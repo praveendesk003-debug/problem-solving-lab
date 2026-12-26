@@ -11,7 +11,7 @@ A systems-oriented collection of high-performance problem-solving techniques, im
 | Optimization | 0/1 knapsack | Dynamic programming with item reconstruction | O(nC) time and memory |
 | Scheduling | Minimum-room interval allocation | Sort by start and reuse earliest finished room | O(n log n) |
 
-The examples use zero-based node and item indices. The library APIs validate graph endpoints and return errors for malformed inputs.
+The examples use zero-based node and item indices. The graph and scheduling APIs reject invalid endpoints and intervals.
 
 ## Run it
 
@@ -34,11 +34,11 @@ The demo solves a weighted route, a network-flow instance, a capacity-constraine
 
 ## Repository map
 
-- \`src/graph.rs\`: shortest paths on non-negative weighted graphs.
-- \`src/flow.rs\`: Dinic maximum flow with residual edges.
-- \`src/optimization.rs\`: knapsack reconstruction and interval room allocation.
-- \`src/main.rs\`: small, reproducible demonstrations.
-- \`docs/roadmap.md\`: next solver families and contribution direction.
+- src/graph.rs: shortest paths on non-negative weighted graphs.
+- src/flow.rs: Dinic maximum flow with residual edges.
+- src/optimization.rs: knapsack reconstruction and interval room allocation.
+- src/main.rs: small, reproducible demonstrations.
+- docs/roadmap.md: next solver families and contribution direction.
 
 ## Problem-solving playbook
 
