@@ -1,0 +1,14 @@
+[package]
+name = "problem-solving-lab"
+version = "0.1.0"
+edition = "2021"
+description = "A systems-oriented lab for advanced algorithms and practical problem solving"
+license = "MIT"
+
+[lib]
+name = "problem_solving_lab"
+path = "src/lib.rs"
+
+[[bin]]
+name = "problem-solving-lab"
+path = "src/main.rs"
